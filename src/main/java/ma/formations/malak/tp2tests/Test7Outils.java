@@ -21,6 +21,8 @@ public class Test7Outils {
                 .apiKey(llmKey)
                 .modelName("gemini-3.5-flash-lite")
                 .temperature(0.3)
+                .logRequests(true)
+                .logResponses(true)
                 .build();
 
         AssistantMeteo assistant =
