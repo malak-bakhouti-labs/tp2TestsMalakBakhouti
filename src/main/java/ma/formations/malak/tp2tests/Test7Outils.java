@@ -28,8 +28,8 @@ public class Test7Outils {
         AssistantMeteo assistant =
                 AiServices.builder(AssistantMeteo.class)
                         .chatModel(model)
-                        .chatMemory(MessageWindowChatMemory.withMaxMessages(20))
-                        .tools(new MeteoTool())
+                        .chatMemory(MessageWindowChatMemory.withMaxMessages(20)) // L'utilisation des outils génère des messages
+                        .tools(new MeteoTool())  // Ajout de l'outil
                         .build();
 
         conversationAvec(assistant);

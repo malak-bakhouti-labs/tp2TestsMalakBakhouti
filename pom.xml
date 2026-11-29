@@ -56,6 +56,7 @@
             <artifactId>logback-classic</artifactId>
             <version>1.6.7</version>
         </dependency>
+        <!-- A cause de dépendances transitives qui utilisent Log4j. -->
         <dependency>
             <groupId>org.apache.logging.log4j</groupId>
             <artifactId>log4j-to-slf4j</artifactId>
