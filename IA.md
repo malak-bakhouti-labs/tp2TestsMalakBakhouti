@@ -1,4 +1,4 @@
-# Utilisation de l'IA pour le TP 2
+# Utilisation de l'IA pour le TP 2 - TESTS
 
 ## Exemple 1 : Test 4 (embeddings), erreur de timeout
 
