@@ -22,7 +22,7 @@ les similarités des modèles BgeSmallEnV15 et gemini-embedding-001.
 **Outil :** Claude (Anthropic)
 
 **Prompt envoyé :**
-> Le code du Test 5 donné par le prof ne compile pas : la classe GoogleAiGeminiChatModel
+> Le code du Test 5 ne compile pas : la classe GoogleAiGeminiChatModel
 > n'est pas trouvée. Est-ce que je dois changer la dépendance ?
 
 **Réponse de l'IA (résumé) :**
@@ -32,4 +32,4 @@ l'import et la classe par GoogleGenAiChatModel. Le reste du code fourni ne chang
 
 **Ce que j'en ai fait :**
 J'ai remplacé GoogleAiGeminiChatModel par GoogleGenAiChatModel sans modifier le reste du
-code du prof. Je l'ai signalé dans mon email.
+code. Je l'ai signalé dans mon email.
