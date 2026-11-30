@@ -33,3 +33,18 @@ l'import et la classe par GoogleGenAiChatModel. Le reste du code fourni ne chang
 **Ce que j'en ai fait :**
 J'ai remplacé GoogleAiGeminiChatModel par GoogleGenAiChatModel sans modifier le reste du
 code. Je l'ai signalé dans mon email.
+
+## Exemple : Test 7 (outils), erreur 429
+
+**Outil :** Claude (Anthropic)
+
+**Prompt envoyé :**
+> J'ai une erreur 429 quand je lance Test7Outils avec gemini-3.5-flash. Pourquoi ?
+
+**Réponse de l'IA (résumé) :**
+L'erreur 429 indique que le quota journalier gratuit du modèle gemini-3.5-flash est dépassé.
+Il faut attendre le lendemain ou utiliser un autre modèle, par exemple gemini-3.5-flash-lite,
+qui a son propre quota.
+
+**Ce que j'en ai fait :**
+J'ai continué le Test 7 avec gemini-3.5-flash-lite et j'ai pu terminer les tests avec les 2 outils.
